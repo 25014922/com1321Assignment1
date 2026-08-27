@@ -1,0 +1,6 @@
+service\Utils.class
+product\Product.class
+com\mycompany\mavenproject2\Mavenproject2.class
+product\ReportData.class
+service\Products.class
+product\ProductCategory.class
